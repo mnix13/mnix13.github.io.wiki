@@ -3,10 +3,10 @@ Numerous tools were utilized in order to create this website.
 ## Front-End Tools 
 
 ### CSS
-CSS was used to add styling to our static HTML pages. 
+CSS was used to add styling to our static HTML pages. CSS was used largely in text/font formatting, table design, and image formatting. We included CSS to each individual page on the site.
 
 ### Bootstrap 
-A Bootstrap theme was used to create a uniform design to the entire website.
+A Bootstrap theme was used to create a uniform design to the entire website. Bootstrap was especially helpful in creating the navigation bar at the top of the site so that users can easily move between the different components of the webpage.
 
 ## Version Control 
 
@@ -24,6 +24,7 @@ Git is a version control system used with GitHub's hosting services. Our team us
 ## Hosting 
 
 ### Namecheap
-[Namecheap](www.namecheap.com) is a website that provides domain names for purchase. We used namecheap to acquire the URL to host our website on.
+[Namecheap](www.namecheap.com) is a website that provides domain names for purchase. We used namecheap to acquire a URL to host our website on. 
 
 ### GitHub Pages
+GitHub Pages is a site hosting service that allows users to create web pages directly from a GitHub repository. Our webpage, cs329e-food.me, is hosted by GitHub Pages through mnix13.github.io. For more information about how we set up our GitHub pages site, see [Hosting|Hosting].
