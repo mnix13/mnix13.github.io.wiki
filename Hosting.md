@@ -1,0 +1,1 @@
+The following gives information on how we set up our website on GitHub Pages
