@@ -27,4 +27,4 @@ Git is a version control system used with GitHub's hosting services. Our team us
 [Namecheap](www.namecheap.com) is a website that provides domain names for purchase. We used namecheap to acquire a URL to host our website on. 
 
 ### GitHub Pages
-GitHub Pages is a site hosting service that allows users to create web pages directly from a GitHub repository. Our webpage, cs329e-food.me, is hosted by GitHub Pages through mnix13.github.io. For more information about how we set up our GitHub pages site, see [Hosting|Hosting].
+GitHub Pages is a site hosting service that allows users to create web pages directly from a GitHub repository. Our webpage, cs329e-food.me, is hosted by GitHub Pages through mnix13.github.io. For more information about how we set up our GitHub pages site, see [[Hosting|Hosting]]
