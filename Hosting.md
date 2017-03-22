@@ -4,7 +4,8 @@ Our project is hosted on GitHub pages, which is a free service for users that ha
 
 1. We created a repository through one of our member's GitHub accounts. This repository (mnix13.github.io) was named with the standard [username].github.io format necessary. 
 
-2. We then cloned the project repository using the following command: 
+2. We then cloned the project repository using the following command:  
+
     `$ git clone https://github.com/mnix13/mnix13.github.io.git`
 
 3. After the repository was cloned to a local machine, an index.html file needed to be created within the project. This index.html file is the Splash page for our website, containing the title and table of contents.
@@ -13,6 +14,10 @@ Our project is hosted on GitHub pages, which is a free service for users that ha
 
 ## Adding the custom domain name
 
-1. To create our custom URL, we first needed to obtain a domain name from [Namecheap](www.namecheap.com). We decided on the URL: __cs329e-food.me__.
+1. To create our custom URL, we first needed to obtain a domain name from [Namecheap](www.namecheap.com).
 
-2. To add this custom URL to our GitHub Pages site, we created a text file into our repository named "CNAME". This file contains the name of our URL, and allows <http://mnix13.github.io> to point to <http://cs329e-food.me>.
+2. To add this custom URL to our GitHub Pages site, we created a CNAME text file into our repository with our domain name:
+
+`cs329e-food.me`
+ 
+This allows <http://mnix13.github.io> to point to <http://cs329e-food.me>.
