@@ -1,4 +1,4 @@
-* Title
-* Introduction
-* Tools
-* Hosting
+* [[Title|Title]]
+* [[Introduction|Introduction]]
+* [[Tools|Tools]]
+* [[Hosting|Hosting]]
