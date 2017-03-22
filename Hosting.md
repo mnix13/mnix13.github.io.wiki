@@ -16,8 +16,4 @@ Our project is hosted on GitHub pages, which is a free service for users that ha
 
 1. To create our custom URL, we first needed to obtain a domain name from [Namecheap](www.namecheap.com).
 
-2. To add this custom URL to our GitHub Pages site, we created a CNAME text file into our repository with our domain name:
-
-`cs329e-food.me`
- 
-This allows <http://mnix13.github.io> to point to <http://cs329e-food.me>.
+2. To add this custom URL to our GitHub Pages site, we created a CNAME text file into our repository with our domain name: cs329e-food.me. This allows <http://mnix13.github.io> to point to <http://cs329e-food.me>.
