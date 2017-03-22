@@ -7,3 +7,5 @@
 ## Recipes
 
 ## Cuisines
+
+# Model Relationships
