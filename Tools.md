@@ -2,7 +2,7 @@ Numerous tools were utilized in order to create this website.
 
 ## Front-End Tools 
 
-### CSS 
+### CSS
 
 ### Bootstrap 
 
@@ -12,7 +12,7 @@ Numerous tools were utilized in order to create this website.
 Our team used [GitHub](www.github.com) for code collaboration and to host the HTML and CSS files to our webpage. GitHub allowed us to keep track of issues completed, and review code added in every commit/merge. 
 
 ### Git
-Git is a version control system used with GitHub's hosting services. 
+Git is a version control system used with GitHub's hosting services. Our team used Git to individually make changes to the project and properly merge these changes with the master repository.
 
 ## Communication
 
