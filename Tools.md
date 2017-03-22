@@ -3,7 +3,7 @@ Numerous tools were utilized in order to create this website.
 ## Front-End Tools 
 
 ### CSS
-CSS was used to add styling to our static HTML pages. CSS was used largely in text/font formatting, table design, and image formatting. We included CSS to each individual page on the site.
+CSS was used to add styling to our static HTML pages. CSS was used largely in text/font formatting, table design, and image formatting. Our external stylesheet is added to every page in the website.
 
 ### Bootstrap 
 A Bootstrap theme was used to create a uniform design to the entire website. Bootstrap was especially helpful in creating the navigation bar at the top of the site so that users can easily move between the different components of the webpage.
