@@ -1,5 +1,5 @@
 ## The Marvelous Thundercats
-This project was created for our Software Engineering course (CS 329E) at UT Austin. The following pages contain a technical report covering the overview, purpose, tools, and hosting of our website. To visit the website, go to: <c329e-food.me>.
+This project was created for our Software Engineering course (CS 329E) at UT Austin. The following pages contain a technical report covering the overview, purpose, tools, and hosting of our website. To visit the website, go to: <cs329e-food.me>.
 
 ## Members
 * Maggie Nix: https://github.com/mnix13
