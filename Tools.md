@@ -1,17 +1,23 @@
 Numerous tools were utilized in order to create this website. 
 
-# Front-End Tools 
+## Front-End Tools 
 
-## CSS 
+### CSS 
 
-## Bootstrap 
+### Bootstrap 
 
-# Version Control 
+## Version Control 
 
-## GitHub
+### GitHub
 
-## Git
+### Git
 
-# Communication
+## Communication
 
-## Slack
+### Slack
+
+## Hosting 
+
+### Namecheap
+
+### GitHub Pages
