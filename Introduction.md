@@ -13,3 +13,6 @@ The attributes for each recipe are as follows: name, seasonal availability, purp
 Each cuisine has five attributes: name, seasonal availability, purpose, locations of production, and additional properties. Further, each cuisines has a column for ingredients needed and associated recipes. The cuisines we decided to use for Phase I are American, French, and Mexican.
 
 ## Model Relationships
+* Each ingredient can be associated with multiple recipes, and multiple cuisines 
+* Each recipe can contain numerous ingredients, but is only related to one cuisine
+* Each cuisine can have multiple recipes, and numerous recipes associated with it
