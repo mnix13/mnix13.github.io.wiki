@@ -11,3 +11,7 @@ Our project is hosted on GitHub pages, which is a free service for users that ha
 4. Lastly, these changes were committed and pushed to the master repository. At this point in the process, visiting mnix13.github.io took us to our basic index.html page. 
 
 ## Adding the custom domain name
+
+1. To create our custom URL, we first needed to obtain a domain name from [Namecheap](www.namecheap.com). We decided on the URL: __cs329e-food.me__.
+
+2. To add this custom URL to our GitHub Pages sit, we had to add a blank text document into our project files named "CNAME". This file only contains the name of our URL. 
