@@ -28,7 +28,7 @@ Each cuisine has the following attributes: name, description, famous chefs, and 
 ## Model Relationships
 This diagram is a physical representation of the relationships between the three pillars, where each pillar (ingredient, recipe, and cuisine) is represented as an entity in a database: 
 
-(diagram to come)
+[[https://github.com/mnix13/mnix13.github.io/blob/master/static/img/DB_diagram.JPG]]
 
 * Each ingredient can be associated with multiple recipes, and multiple cuisines 
 * Each recipe can contain numerous ingredients, but is only related to one cuisine
