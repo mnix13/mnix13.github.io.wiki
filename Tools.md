@@ -19,7 +19,7 @@ Git is a version control system used with GitHub's hosting services. Our team us
 ## Communication
 
 ### Slack
-[Slack](www.slack.com) is a team-collaboration tool. Our team used Slack for communication about the project, including task delegation and troubleshooting. Slack provided a convenient way to solve issues and share documents/files quickly. Slack is also connected to GitHub which is extremely helpful in alerting members of the team when others are making changes/commits. 
+[Slack](https://slack.com) is a team-collaboration tool. Our team used Slack for communication about the project, including task delegation and troubleshooting. Slack provided a convenient way to solve issues and share documents/files quickly. Slack is also connected to GitHub which is extremely helpful in alerting members of the team when others are making changes/commits. 
 
 ## Hosting 
 
