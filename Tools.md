@@ -6,7 +6,7 @@ Numerous tools were utilized in order to create this website.
 CSS was used to add styling to our static HTML pages. CSS was used largely in text/font formatting, table design, and image formatting. Our external stylesheet is added to every page in the website.
 
 ### Bootstrap 
-A Bootstrap theme was used to create a uniform design to the entire website. Bootstrap was especially helpful in creating the navigation bar at the top of the site so that users can easily move between the different components of the webpage.
+A [Bootstrap](http://getbootstrap.com/) theme was used to create a uniform design to the entire website. Bootstrap was especially helpful in creating the navigation bar at the top of the site so that users can easily move between the different components of the webpage.
 
 ### JavaScript
 JavaScript was used on the front-end of the Splash page in order to create a decorative slideshow of pictures relating to the theme of the site.
@@ -17,7 +17,7 @@ JavaScript was used on the front-end of the Splash page in order to create a dec
 Our team used [GitHub](www.github.com) for code collaboration and to host the HTML and CSS files of our webpage. GitHub allowed us to keep track of issues completed, and review code added or removed in each commit. 
 
 ### Git
-Git is a version control system used with GitHub's hosting services. Our team used Git to individually make changes to the project within a dev branch and then properly merge these changes with the master repository.
+[Git](https://git-scm.com/) is a version control system used with GitHub's hosting services. Our team used Git to individually make changes to the project within a dev branch and then properly merge these changes with the master repository.
 
 ## Communication
 
@@ -30,4 +30,4 @@ Git is a version control system used with GitHub's hosting services. Our team us
 [Namecheap](www.namecheap.com) is a website that provides domain names for purchase. We used namecheap to acquire a URL to host our website on. 
 
 ### GitHub Pages
-GitHub Pages is a site hosting service that allows users to create web pages directly from a GitHub repository. Our webpage, cs329e-food.me, is hosted by GitHub Pages through mnix13.github.io. For more information about how we set up our GitHub pages site, see [[Hosting|Hosting]]
+[GitHub Pages](https://pages.github.com/) is a site hosting service that allows users to create web pages directly from a GitHub repository. Our webpage, cs329e-food.me, is hosted by GitHub Pages through mnix13.github.io. For more information about how we set up our GitHub pages site, see [[Hosting|Hosting]]
