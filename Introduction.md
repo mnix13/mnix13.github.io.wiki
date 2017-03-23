@@ -26,6 +26,10 @@ The attributes for each recipe are as follows: appearance, name, description, ca
 Each cuisine has the following attributes: name, description, famous chefs, and locations. Further, each cuisine has a column for associated recipes and common ingredients. The cuisines we decided to use for Phase I are American, French, and Mexican.
 
 ## Model Relationships
+This diagram is a physical representation of the relationships between the three entities: 
+
+(diagram to come)
+
 * Each ingredient can be associated with multiple recipes, and multiple cuisines 
 * Each recipe can contain numerous ingredients, but is only related to one cuisine
 * Each cuisine can have multiple recipes, and numerous ingredients associated with it
