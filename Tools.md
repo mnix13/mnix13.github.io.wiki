@@ -9,7 +9,7 @@ CSS was used to add styling to our static HTML pages. CSS was used largely in te
 A Bootstrap theme was used to create a uniform design to the entire website. Bootstrap was especially helpful in creating the navigation bar at the top of the site so that users can easily move between the different components of the webpage.
 
 ### JavaScript
-
+JavaScript was used on the front-end of the Splash page in order to create a decorative slideshow of pictures relating to the theme of the site.
 
 ## Version Control 
 
