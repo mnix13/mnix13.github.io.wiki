@@ -8,6 +8,9 @@ CSS was used to add styling to our static HTML pages. CSS was used largely in te
 ### Bootstrap 
 A Bootstrap theme was used to create a uniform design to the entire website. Bootstrap was especially helpful in creating the navigation bar at the top of the site so that users can easily move between the different components of the webpage.
 
+### JavaScript
+
+
 ## Version Control 
 
 ### GitHub
