@@ -1,16 +1,18 @@
 ## Website Overview
 
-This project consists of 14 HTML pages: 
-1. Splash page: This page has a table of contents for navigating through the website, along with some design elements relating to the theme.
-2. About Page: This page has information about each of the contributors in this project. Further, this page contains statistics about activity of the GitHub repository (commits, issues, etc).  
-3-6. Ingredients Pages (overview, individual ingredient pages): These pages contain tables with information about food ingredients.
-7-10. Recipe Pages (overview, individual recipe pages): These pages contain tables with information about recipes.
-11-14. Cuisine Pages (overview, individual cuisine pages): These pages contain tables with information about cuisines.
-
-
-
 ### Use Cases
 This website is intended to act as a cookbook for users, providing information on different ingredients, recipes, and cuisines. If a user has a specific cuisine in mind, they can navigate to the 'cuisine' page to find their preferred cuisine, look at recipes from that cuisine, and gain more information on each ingredient from any recipe. Similarly, if a user has certain ingredients available to them, they can browse the 'ingredients' tab to see which recipes the ingredient is featured in. Beyond being a cookbook, however, the website provides additional information (such as seasonality, locations, and properties) of all three pillars.
+
+### Splash page (pg. 1) 
+This page has a table of contents for navigating through the website, along with some design elements relating to the theme.
+
+### About Page (pg. 2)
+This page has information about each of the contributors in this project. Further, this page contains statistics about activity of the GitHub repository (commits, issues, etc).  
+
+### Pillar Pages (pg. 3-14)
+* Ingredients Pages (overview, individual ingredient pages) - These pages contain tables with information about food ingredients.
+* Recipe Pages (overview, individual recipe pages) - These pages contain tables with information about recipes.
+* Cuisine Pages (overview, individual cuisine pages) - These pages contain tables with information about cuisines.
 
 ## Pillars
 
