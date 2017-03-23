@@ -14,12 +14,12 @@ A Bootstrap theme was used to create a uniform design to the entire website. Boo
 Our team used [GitHub](www.github.com) for code collaboration and to host the HTML and CSS files of our webpage. GitHub allowed us to keep track of issues completed, and review code added or removed in each commit. 
 
 ### Git
-Git is a version control system used with GitHub's hosting services. Our team used Git to individually make changes to the project and properly merge these changes with the master repository.
+Git is a version control system used with GitHub's hosting services. Our team used Git to individually make changes to the project within a dev branch and then properly merge these changes with the master repository.
 
 ## Communication
 
 ### Slack
-[Slack](www.slack.com) is a team-collaboration tool. Our team used Slack for communication about the project, including task delegation and troubleshooting. Slack provided a convenient way to solve issues and share documents/files quickly.
+[Slack](www.slack.com) is a team-collaboration tool. Our team used Slack for communication about the project, including task delegation and troubleshooting. Slack provided a convenient way to solve issues and share documents/files quickly. Slack is also connected to GitHub which is extremely helpful in alerting members of the team when others are making changes/commits. 
 
 ## Hosting 
 
