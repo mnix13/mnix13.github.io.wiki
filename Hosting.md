@@ -2,7 +2,11 @@
 
 Our project is hosted on GitHub pages, which is a free service for users that have a GitHub account. The following steps were taken in order to create our website: 
 
-1. We created a repository through one of our member's GitHub accounts. This repository (mnix13.github.io) was named with the standard [username].github.io format necessary. 
+1. We created a repository (mnix13.github.io) through one of our member's GitHub accounts. In order for GitHub to recognize that the repository will link to a GitHub Pages site, the repository must be named in the following format: 
+
+    `username.github.io`
+
+     (where 'username' is the GitHub username of the member creating the repository)
 
 2. We then cloned the project repository using the following command:  
 
