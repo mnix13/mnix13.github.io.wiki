@@ -12,10 +12,11 @@ A [Bootstrap](http://getbootstrap.com/) theme was used to create a uniform desig
 JavaScript was used on the front-end of the Splash page in order to create a decorative slideshow of pictures relating to the theme of the site.
 
 ### jQuery
-A [jQuery](https://jquery.com/) is a JavaScript library. 
+jQuery is a JavaScript library used for document traversal and event handling. Our primary use of jQuery is as a requirement for DataTables. JQuery is available under the Apache license, which allows us to use it on our project.    
+
 
 ### DataTables
-A [DataTables](https://datatables.net/) is a jQuery plug-in for table functionality. It add searching, pagination, and sorting to any table as long as it is within the correct format. We use DataTables to achieve a bug-free and uniform UI. Our philosophy is to use available, tested tools rather than writing our own JavaScript. 
+[DataTables](https://datatables.net/) is a jQuery plug-in for table functionality. It add searching, pagination, and sorting to any table as long as it is within the correct format. We use DataTables to achieve a bug-free and uniform UI. Our philosophy is to use available, tested tools rather than writing our own JavaScript. 
 DataTables is licensed under the MIT license, so it is free to use in any project. It is also an open source project, with many add-ons.  
 
 ## Version Control 
