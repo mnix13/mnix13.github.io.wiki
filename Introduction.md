@@ -31,6 +31,8 @@ This diagram is a physical representation of the relationships between the three
 
 [[https://github.com/mnix13/mnix13.github.io/blob/master/static/img/DB_diagram.JPG]]
 
-* Each ingredient can be associated with multiple recipes, and multiple cuisines 
-* Each recipe can contain numerous ingredients, but is only related to one cuisine
-* Each cuisine can have multiple recipes, and numerous ingredients associated with it
+* Each ingredient can be associated with multiple recipes, and multiple cuisines.
+* Each recipe can contain numerous ingredients, but is only related to one cuisine.
+* Each cuisine can have multiple recipes, and numerous ingredients associated with it.
+* The cuisine-ingredient bridge table contains each unique ingredient-cuisine combination, and is related to exactly one ingredient and one cuisine. This table has a composite primary key of cuisine name and ingredient name.
+* The recipe-ingredient bridge table contains each unique recipe-ingredient combinations, and is related to exactly one recipe and one ingredient. This table has a composite primary key of recipe name and ingredient name.
