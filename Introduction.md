@@ -27,7 +27,7 @@ The attributes for each recipe are as follows: appearance, name, description, ca
 Each cuisine has the following attributes: name, description, famous chefs, and locations. Further, each cuisine has a column for associated recipes and common ingredients. The cuisines we decided to use for Phase I are American, Argentinian, Cajun, French, Italian, and Mexican.
 
 ## Model Relationships
-This diagram is a physical representation of the relationships between the three pillars, where each pillar (ingredient, recipe, and cuisine) is represented as an entity in a database: 
+This diagram is a physical representation of the relationships between the three pillars, where each pillar (ingredient, recipe, and cuisine) is represented as an entity in a database. We decided to use the name of a component as the primary key in each entity. This ensures that no ingredients, recipes, or cuisines are repeated and that each item has a unique identifier. Further, since some tables have many-to-many relationships, we depicted bridge tables that hold composite primary keys. The ER diagram of this database is shown below: 
 
 [[https://github.com/mnix13/mnix13.github.io/blob/master/static/img/DB_diagram.JPG]]
 
