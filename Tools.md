@@ -16,7 +16,7 @@ jQuery is a JavaScript library used for document traversal and event handling. O
 
 
 ### DataTables
-[DataTables](https://datatables.net/) is a jQuery plug-in for table functionality. It add searching, pagination, and sorting to any table as long as it is within the correct format. We use DataTables to achieve a bug-free and uniform UI. Our philosophy is to use available, tested tools rather than writing our own JavaScript. 
+[DataTables](https://datatables.net/) is a jQuery plug-in for table functionality. It adds searching, pagination, and sorting to any table as long as it is within the correct format. We use DataTables to achieve a bug-free and uniform UI. Our philosophy is to use available, tested tools rather than writing our own JavaScript. 
 DataTables is licensed under the MIT license, so it is free to use in any project. It is also an open source project, with many add-ons.  
 
 ## Version Control 
