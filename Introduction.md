@@ -15,7 +15,7 @@ This page has information about each of the contributors in this project. Furthe
 * Cuisine Pages (overview, individual cuisine pages) - These pages contain tables with information about cuisines.
 
 ## Pillars
-For our three pillars, we chose ingredients, recipes, and cuisines, since those are the primary components in each cookbook. 
+For our three pillars, we chose ingredients, recipes, and cuisines, since those are the primary components in each cookbook. However, since there are many components that go into a cookbook, our data model can easily be expanded to include more details.
 
 ### Ingredients 
 The attributes for each ingredient are as follows: name, seasonal availability, purpose, and additional properties. Further, each ingredient has a column for recipes it is used in, and cuisines that it is associated with. The ingredients we decided to use for Phase II of this project are Bell Peppers, Carrots, Celery, Chicken, Onions, and Parsley.
