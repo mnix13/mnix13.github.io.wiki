@@ -1,5 +1,4 @@
 * [[Title|Title]]
 * [[Introduction|Introduction]]
-   * [[Website Overview|Website Overview]]
 * [[Tools|Tools]]
 * [[Hosting|Hosting]]
