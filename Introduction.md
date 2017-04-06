@@ -16,3 +16,4 @@ This page has information about each of the contributors in this project. Furthe
 * Ingredients Pages (overview, individual ingredient pages) - These pages contain tables with information about food ingredients.
 * Recipe Pages (overview, individual recipe pages) - These pages contain tables with information about recipes.
 * Cuisine Pages (overview, individual cuisine pages) - These pages contain tables with information about cuisines.
+* For more information about the individual pillars, see the [[Pillars|Pillars]] page.
