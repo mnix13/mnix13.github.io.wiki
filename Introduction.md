@@ -6,10 +6,10 @@ This website is intended to act as a cookbook for users, providing information o
 Further, each main page (ingredients.html, recipes.html, and cuisines.html) has a table with instances of the model. The user can sort this table by any of the attributes, choose how many components to see per page, and search the entire table to easily find information. For example, if the user is on the recipe page and wants to see which recipes are Cajun, they can simply type "Cajun" in the search box. 
 
 ### Splash page (pg. 1) 
-This page has a table of contents for navigating through the website, along with some design elements relating to the theme.
+This page has information about the content of the website, along with some design elements relating to the theme. The splash page can be accessed by clicking on "Food is Life" or "Home" on the navigation bar.
 
 ### About Page (pg. 2)
-This page has information about each of the contributors in this project. Further, this page contains statistics about activity of the GitHub repository (commits, issues, etc).  
+This page has information about each of the contributors in this project. Further, this page contains statistics about activity of the GitHub repository (commits, issues, etc), links to the GitHub repository, and a list of tools used for the site.
 
 ### Pillar Pages (pg. 3-14)
 * Each main page with a table can be sorted, searched, and customized to help the user more easily find information.
