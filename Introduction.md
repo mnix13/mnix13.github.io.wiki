@@ -11,7 +11,7 @@ This page has information about the content of the website, which results in an 
 ### About Page (pg. 2)
 This page has information about each of the contributors in this project. Further, this page contains statistics about activity of the GitHub repository (commits, issues, etc), links to the GitHub repository, and a list of tools used for the site.
 
-### Pillar Pages (pg. 3-14)
+### Pillar Pages (pg. 3-23)
 * Each main page with a table can be sorted, searched, and customized to help the user more easily find information.
 * Ingredients Pages (overview, individual ingredient pages) - These pages contain tables with information about food ingredients.
 * Recipe Pages (overview, individual recipe pages) - These pages contain tables with information about recipes.
