@@ -1,7 +1,7 @@
 ## Website Overview
 
 ### Use Cases
-This website is intended to act as a cookbook for users, providing information on different ingredients, recipes, and cuisines. If a user has a specific cuisine in mind, they can navigate to the 'cuisine' page to find their preferred cuisine, look at recipes from that cuisine, and gain more information on each ingredient from any recipe. Similarly, if a user has certain ingredients available to them, they can browse the 'ingredients' tab to see which recipes the ingredient is featured in. Beyond being a cookbook, however, the website provides additional information (such as seasonality, locations, and properties) of all three pillars.
+This website is intended to act as a cookbook for users, providing information on different ingredients, recipes, and cuisines. If a user has a specific cuisine in mind, they can navigate to the 'cuisine' page to find their preferred cuisine, look at recipes from that cuisine, and gain more information on each ingredient from any recipe. Similarly, if a user has certain ingredients available to them, they can browse the 'ingredients' tab to see which recipes the ingredient is featured in. Beyond being a cookbook, however, the website provides additional information (such as seasonality, locations, and properties) of all three pillars. Further, each main page (ingredients.html, recipes.html, and cuisines.html) has a table with instances of the model. The user can sort this table by any of the attributes, choose how many components to see per page, and search the entire table to easily find information.
 
 ### Splash page (pg. 1) 
 This page has a table of contents for navigating through the website, along with some design elements relating to the theme.
