@@ -16,26 +16,3 @@ This page has information about each of the contributors in this project. Furthe
 * Ingredients Pages (overview, individual ingredient pages) - These pages contain tables with information about food ingredients.
 * Recipe Pages (overview, individual recipe pages) - These pages contain tables with information about recipes.
 * Cuisine Pages (overview, individual cuisine pages) - These pages contain tables with information about cuisines.
-
-## Pillars
-For our three pillars, we chose ingredients, recipes, and cuisines, since those are the primary components in each cookbook. However, since there are many components that go into a cookbook, our data model can easily be expanded to include more details.
-
-### Ingredients 
-The attributes for each ingredient are as follows: name, seasonal availability, purpose, and additional properties. Further, each ingredient has a column for recipes it is used in, and cuisines that it is associated with. The ingredients we decided to use for Phase II of this project are Bell Peppers, Carrots, Celery, Chicken, Onions, and Parsley.
-
-### Recipes
-The attributes for each recipe are as follows: appearance, name, description, calories, and cuisine. Further, each recipe has information regarding what ingredients are needed for it. The recipes we decided to use for Phase I of this project are Chicken Alfredo, Chimichurri, Holy Trinity, Mirepoix, Pico de Gallo, and Salad.
-
-### Cuisines
-Each cuisine has the following attributes: name, description, famous chefs, and locations. Further, each cuisine has a column for associated recipes and common ingredients. The cuisines we decided to use for Phase I are American, Argentinian, Cajun, French, Italian, and Mexican.
-
-## Model Relationships
-This diagram is a physical representation of the relationships between the three pillars, where each pillar (ingredient, recipe, and cuisine) is represented as an entity in a database. We decided to use the name of a component as the primary key in each entity. This ensures that no ingredients, recipes, or cuisines are repeated and that each item has a unique identifier. Further, since some tables have many-to-many relationships, we depicted bridge tables that hold composite primary keys. The ER diagram of this database is shown below: 
-
-[[https://github.com/mnix13/mnix13.github.io/blob/master/static/img/DB_diagram.JPG]]
-
-* Each ingredient can be associated with multiple recipes, and multiple cuisines.
-* Each recipe can contain numerous ingredients, but is only related to one cuisine.
-* Each cuisine can have multiple recipes, and numerous ingredients associated with it.
-* The cuisine-ingredient bridge table contains each unique ingredient-cuisine combination, and is related to exactly one ingredient and one cuisine. This table has a composite primary key of cuisine name and ingredient name.
-* The recipe-ingredient bridge table contains each unique recipe-ingredient combinations, and is related to exactly one recipe and one ingredient. This table has a composite primary key of recipe name and ingredient name.
