@@ -1,6 +1,6 @@
 * [[Title|Title]]
 * [[Introduction|Introduction]]
     * [[Pillars|Pillars]]
-    * [[Model Relationships||Model Relationships]]
+    * [[Model Relationships|Models]]
 * [[Tools|Tools]]
 * [[Hosting|Hosting]]
