@@ -1,4 +1,3 @@
-## Pillars
 For our three pillars, we chose ingredients, recipes, and cuisines, since those are the primary components in each cookbook. However, since there are many components that go into a cookbook, our data model can easily be expanded to include more details.
 
 ### Ingredients 
