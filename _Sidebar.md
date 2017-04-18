@@ -2,5 +2,6 @@
 * [[Introduction|Introduction]]
     * [[Pillars|Pillars]]
     * [[Model Relationships|Models]]
+    * [[User Stories|Stories]]
 * [[Tools|Tools]]
 * [[Hosting|Hosting]]
