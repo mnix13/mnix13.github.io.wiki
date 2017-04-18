@@ -39,3 +39,8 @@ Our team used [GitHub](www.github.com) for code collaboration and to host the HT
 
 ### GitHub Pages
 [GitHub Pages](https://pages.github.com/) is a site hosting service that allows users to create web pages directly from a GitHub repository. Our webpage, cs329e-food.me, is hosted by GitHub Pages through mnix13.github.io. For more information about how we set up our GitHub pages site, see [[Hosting|Hosting]]
+
+## User Stories
+
+### Planning Poker
+For more information about the user stories for this project, see [[User Stories|Stories]]
