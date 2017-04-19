@@ -1,5 +1,4 @@
-To complete this project we have created 6 main user stories. These stories help break up the project into manageable steps.
-Each user story is listed below with a brief explanation, the time estimated to complete it, and the total time that was actual taken to complete it.
+To complete this project we have created 6 main user stories. These stories help break up the project into manageable steps in order to better guarantee a successful end product. Each user story is listed below with a brief explanation, any assumptions made, the time we estimated to complete it, and the total time that was actual taken to complete it.
 
 **1. Create static HTML site hosted on GitHub pages with three models**
 * _Description:_ This user story supports the creation of the GitHub repository having GitHub pages incorporated where the NameCheap URL will point to. The site will contain static HTML pages that hold three model subjects (Cuisines, Recipes, and Ingredients). Each model will have at least three instances and each instance will have at least five attributes to describe it. 
@@ -36,3 +35,6 @@ Each user story is listed below with a brief explanation, the time estimated to 
 * _Assumptions:_ 
 * _Time Estimate:_ 3 hours
 * _Actual Time Spent:_ 5 hours 
+
+
+The user stories were built out on both http://www.planitpoker.com and https://www.planningpoker.com
