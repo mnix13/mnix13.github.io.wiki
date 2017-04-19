@@ -43,4 +43,4 @@ Our team used [GitHub](www.github.com) for code collaboration and to host the HT
 ## User Stories
 
 ### Planning Poker
-For more information about the user stories for this project, see [[User Stories|Stories]]
+To break this project up into manageable pieces, we've created 6 user stories. For more information about the user stories for this project, see [[User Stories|Stories]]
