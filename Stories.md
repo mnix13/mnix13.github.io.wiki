@@ -12,7 +12,7 @@ Each user story is listed below with a brief explanation, the time estimated to 
 * _Actual Time Spent:_ 1 hours
 
 **3. Implement front-end using JavaScript**
-* _Description:_ We added a slide show of pictures on the splash page of the site. The slide show is implemented using JavaScript features that are set to begin rotating when the window loads and continuously rotates on a timer. 
+* _Description:_ By implementing JavaScript we will be able to enhance the splash page to create an appealing viewing experience. We will incorporate a slide show of pictures to represent the various options we have available throughout our models. The slide show will be implemented using JavaScript features that are set to begin rotating when the window loads and continuously rotates on a timer. 
 * _Time Estimate:_ 3 hours
 * _Actual Time Spent:_ 2 hours
 
