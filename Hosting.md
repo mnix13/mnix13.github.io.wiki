@@ -25,3 +25,6 @@ Our project is hosted on GitHub pages, which is a free service for users that ha
 ## Flask
 
 ## Digital Ocean
+
+## Bootswatch?
+
