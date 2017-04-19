@@ -25,7 +25,7 @@ Our project is hosted on GitHub pages, which is a free service for users that ha
 ## Speaker Deck
 Our presentation of our project is hosted on Speaker Deck, which is a free service for users that have a Speaker Deck account.
 
-We simple created a power point presentation via google docs and then exported it as pdf. We then uploaded the pdf presentation to Speaker Deck and voila, our presentation!
+We simple created a power point presentation via google docs and then exported it as pdf. We then uploaded the pdf presentation to Speaker Deck and voila, our [presentation](https://speakerdeck.com/greyeyedpallas/cs329e-presentation-food-is-life)!
 
 ## Flask
 
