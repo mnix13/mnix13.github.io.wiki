@@ -37,4 +37,4 @@ To complete this project we have created 6 main user stories. These stories help
 * _Actual Time Spent:_ 5 hours 
 
 
-The user stories were built out on both http://www.planitpoker.com and https://www.planningpoker.com
+The user stories were built out on both [Planning Poker](https://www.planningpoker.com/) and [PlanITPoker](http://www.planitpoker.com/). However, the sites were unclear on how to add descriptions to each user story and therefore both sites only represent the user stories available, not their description or progress. This information is only listed out in the above content. 
