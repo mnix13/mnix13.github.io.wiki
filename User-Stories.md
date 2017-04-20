@@ -25,7 +25,7 @@ To complete this project we have created 6 main user stories. These stories help
 * _Actual Time Spent:_ 4 hours
 
 **5. Implement back-end using Python and Flask**
-* _Description:_
+* _Description:_ We will use Jinja templates to render the model and pillar pages of our website. Instead of using static HTML, we will populate the data from a JSON file into template HTML files, which will massively cut down on the number of files being used for the website.
 * _Assumptions:_ 
 * _Time Estimate:_ 5 hours
 * _Actual Time Spent:_ 8 hours
