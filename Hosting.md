@@ -31,5 +31,3 @@ We simply created a power point presentation via google docs and then exported i
 
 ## Digital Ocean
 
-## Bootswatch?
-
