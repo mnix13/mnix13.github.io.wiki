@@ -23,7 +23,7 @@ Our project is hosted on GitHub pages, which is a free service for users that ha
 2. To add this custom URL to our GitHub Pages site, we followed the steps presented by Namecheap that made the connection between the customer URL and our GitHub repository for the site. By doing this, a CNAME text file was automatically created in our repository with our domain name: cs329e-food.me. This then allows <http://mnix13.github.io> to point to <http://cs329e-food.me>.
 
 ## Speaker Deck
-Our presentation of our project is hosted on Speaker Deck, which is a free service for users that have a Speaker Deck account.
+Our presentation of our project is hosted on Speaker Deck, which is a free service for users that have a Speaker Deck account. The presentation consists of five slides: a title slide, demonstration, issue tracker statistics, a group critique, and a self critique. As part of Phase III of this project, we were instructed to provide a critique for another group's website in our class, as well as a critique of our own website. These critiques can be found on slide 4 and 5 of the presentation, respectively. 
 
 We simply created a power point presentation via google docs and then exported it as pdf. We then uploaded the pdf presentation to Speaker Deck and voila, our [presentation](https://speakerdeck.com/greyeyedpallas/cs329e-presentation-food-is-life)!
 
