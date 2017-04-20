@@ -14,10 +14,12 @@ JavaScript was used on the front-end of the Splash page in order to create a dec
 ### jQuery
 jQuery is a JavaScript library used for document traversal and event handling. Our primary use of jQuery is as a requirement for DataTables. JQuery is available under the Apache license, which allows us to use it on our project.    
 
-
 ### DataTables
 [DataTables](https://datatables.net/) is a jQuery plug-in for table functionality. It adds searching, pagination, and sorting to any table as long as it is within the correct format. We use DataTables to achieve a bug-free and uniform UI. Our philosophy is to use available, tested tools rather than writing our own JavaScript. 
 DataTables is licensed under the MIT license, so it is free to use in any project. It is also an open source project, with many add-ons.  
+
+### Jinja Templating
+Flask utilizes Jinja templates when returning HTML views, a rich way to utilize Pythonic syntax in order to render pages. By generalizing our model and pillar templates, we were able to completely rebuild our site using only five HTML files instead of the ~20 or so when we had a static site. By creating a `base.html` and extending each page off of that, making simple edits (such as changing a stylesheet) became trivial. Our new five pages are `base.html`, `index.html`, `about.html`, `itembase.html`, and `modelbase.html`. We only have two custom pages (`index` and `about`), and the rest of our pages are rendered using `itembase` and `modelbase`. Everything is extended from `base`.     
 
 ## Version Control 
 
@@ -41,9 +43,10 @@ Our team used [GitHub](www.github.com) for code collaboration and to host the HT
 [GitHub Pages](https://pages.github.com/) is a site hosting service that allows users to create web pages directly from a GitHub repository. Our webpage, cs329e-food.me, is hosted by GitHub Pages through mnix13.github.io. For more information about how we set up our GitHub pages site, see [[Hosting|Hosting]]
 
 ### Flask
+Flask is a powerful backend server tool written in Python. It allows you to route URLs to specific functions and use Python logic to render a template to return. It's a simple, but powerful, tool. While we didn't use Flask to monitor user state via cookies or HTTP headers, it would've been very simple to do so.
 
 ### Digital Ocean 
-see [[Hosting|Hosting]]
+See [[Hosting|Hosting]]
 
 ## User Stories
 
