@@ -56,4 +56,4 @@ See [[Hosting|Hosting]]
 ## User Stories
 
 ### Planning Poker
-To break this project up into manageable pieces, we've created 6 user stories. For more information about the user stories for this project, see [[User Stories|User Stories]]
+User stories are a primary component of Extreme Programming, and help us developers ensure each aspect of this project gets completed. Further, by breaking up the project into manageable pieces, we can more accurately estimate the time to completion. For this website, we created 6 user stories. For more details about the user stories for this project, see [[User Stories|User Stories]]
