@@ -27,7 +27,5 @@ Our presentation of our project is hosted on Speaker Deck, which is a free servi
 
 We simply created a power point presentation via google docs and then exported it as pdf. We then uploaded the pdf presentation to Speaker Deck and voila, our [presentation](https://speakerdeck.com/greyeyedpallas/cs329e-presentation-food-is-life)!
 
-## Flask
-
 ## Digital Ocean
 
