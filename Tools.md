@@ -24,6 +24,11 @@ DataTables is licensed under the MIT license, so it is free to use in any projec
 ### Jinja Templating
 Flask utilizes Jinja templates when returning HTML views, a rich way to utilize Pythonic syntax in order to render pages. By generalizing our model and pillar templates, we were able to completely rebuild our site using only five HTML files instead of the ~20 or so when we had a static site. By creating a `base.html` and extending each page off of that, making simple edits (such as changing a stylesheet) became trivial. Our new five pages are `base.html`, `index.html`, `about.html`, `itembase.html`, and `modelbase.html`. We only have two custom pages (`index` and `about`), and the rest of our pages are rendered using `itembase` and `modelbase`. Everything is extended from `base`.     
 
+## Back-End Tools
+
+### Flask
+Flask is a powerful backend server tool written in Python. It allows you to route URLs to specific functions and use Python logic to render a template to return. It's a simple, but powerful, tool. While we didn't use Flask to monitor user state via cookies or HTTP headers, it would've been very simple to do so.
+
 ## Version Control 
 
 ### GitHub
@@ -44,9 +49,6 @@ Our team used [GitHub](www.github.com) for code collaboration and to host the HT
 
 ### GitHub Pages
 [GitHub Pages](https://pages.github.com/) is a site hosting service that allows users to create web pages directly from a GitHub repository. Our webpage, cs329e-food.me, is hosted by GitHub Pages through mnix13.github.io. For more information about how we set up our GitHub pages site, see [[Hosting|Hosting]]
-
-### Flask
-Flask is a powerful backend server tool written in Python. It allows you to route URLs to specific functions and use Python logic to render a template to return. It's a simple, but powerful, tool. While we didn't use Flask to monitor user state via cookies or HTTP headers, it would've been very simple to do so.
 
 ### Digital Ocean 
 See [[Hosting|Hosting]]
