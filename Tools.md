@@ -27,7 +27,7 @@ Flask utilizes Jinja templates when returning HTML views, a rich way to utilize 
 ## Back-End Tools
 
 ### Flask
-Flask is a powerful backend server tool written in Python. It allows you to route URLs to specific functions and use Python logic to render a template to return. It's a simple, but powerful, tool. While we didn't use Flask to monitor user state via cookies or HTTP headers, it would've been very simple to do so.
+Flask is a powerful backend server tool written in Python. It allows you to route URLs to specific functions and use Python logic to render a template to return. It's a simple, but powerful, tool. While we didn't use Flask to monitor user state via cookies or HTTP headers, it would have been very simple to do so.
 
 ## Version Control 
 
