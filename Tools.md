@@ -57,7 +57,7 @@ Our team used [GitHub](www.github.com) for code collaboration and to host the HT
 [GitHub Pages](https://pages.github.com/) is a site hosting service that allows users to create web pages directly from a GitHub repository. Our webpage, cs329e-food.me, is hosted by GitHub Pages through mnix13.github.io. For more information about how we set up our GitHub pages site, see [[Hosting|Hosting]]
 
 ### Digital Ocean 
-See [[Hosting|Hosting]]
+Digital Ocean is a cloud infrastructure provider that we used to host our website. Our Digital Ocean server is connected to our GitHub repository. To learn more information about the configuration of our Digital Ocean server, see [[Hosting|Hosting]]
 
 ## User Stories
 
