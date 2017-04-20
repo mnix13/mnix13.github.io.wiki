@@ -53,6 +53,12 @@ Our team used [GitHub](www.github.com) for code collaboration and to host the HT
 ### Digital Ocean 
 See [[Hosting|Hosting]]
 
+### Apache  
+See [[Hosting|Hosting]]
+
+### Virtualenv 
+See [[Hosting|Hosting]]
+
 ## User Stories
 
 ### Planning Poker
