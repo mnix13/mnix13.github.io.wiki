@@ -29,10 +29,10 @@ Flask utilizes Jinja templates when returning HTML views, a rich way to utilize 
 ### Flask
 Flask is a powerful backend server tool written in Python. It allows you to route URLs to specific functions and use Python logic to render a template to return. It's a simple, but powerful, tool. While we didn't use Flask to monitor user state via cookies or HTTP headers, it would have been very simple to do so.
 
-## Apache 
+### Apache 
 Apache is the web server we use to handle HTTP requests for our website. Our webserver is set to listen on port 80, but with no listeners on port 443 for HTTPS requests. We chose Apache due to the requirement from our client, along with the easy integration within our Linux and Python stack. 
 
-## Virtualenva
+### Virtualenva
 To manage environments within our server, we use a package in Python called “virtualenv”. Virtualenv allows us to manage packages and versioning within different applications. This is somewhat overkill for our project due to the lack of other applications within the environment. We also don’t use any other python packages beyond the Flask application. In all reality, we could have done without the Virtualenv package. 
 
 ## Version Control 
