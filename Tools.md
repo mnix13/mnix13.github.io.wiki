@@ -29,6 +29,12 @@ Flask utilizes Jinja templates when returning HTML views, a rich way to utilize 
 ### Flask
 Flask is a powerful backend server tool written in Python. It allows you to route URLs to specific functions and use Python logic to render a template to return. It's a simple, but powerful, tool. While we didn't use Flask to monitor user state via cookies or HTTP headers, it would have been very simple to do so.
 
+### Apache  
+
+
+### Virtualenv 
+
+
 ## Version Control 
 
 ### GitHub
@@ -51,12 +57,6 @@ Our team used [GitHub](www.github.com) for code collaboration and to host the HT
 [GitHub Pages](https://pages.github.com/) is a site hosting service that allows users to create web pages directly from a GitHub repository. Our webpage, cs329e-food.me, is hosted by GitHub Pages through mnix13.github.io. For more information about how we set up our GitHub pages site, see [[Hosting|Hosting]]
 
 ### Digital Ocean 
-See [[Hosting|Hosting]]
-
-### Apache  
-See [[Hosting|Hosting]]
-
-### Virtualenv 
 See [[Hosting|Hosting]]
 
 ## User Stories
